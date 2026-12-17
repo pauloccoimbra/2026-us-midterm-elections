@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-16T03:14:12Z",
+ "updated": "2026-12-17T02:43:31Z",
  "houseTotals": {
-  "D": 256,
-  "R": 169,
-  "source": "AP count via CaliforniaToday",
-  "asOf": "Nov 14, 2026 12:01 AM ET"
+  "D": 260,
+  "R": 175,
+  "source": "Wikipedia and news reports (all 435 races decided)",
+  "asOf": "Dec 16, 2026"
  },
  "races": {
   "S-ME": {
@@ -107,6 +107,34 @@
    "cands": [],
    "called": "D"
   },
+  "S-MS": {
+   "pct": 0,
+   "cands": [],
+   "called": "D",
+   "note": "Colom (D) 49.2%, Hyde-Smith (R) 48.7% per AP figures; Hyde-Smith conceded (reports of Nov 12)."
+  },
+  "S-AK": {
+   "pct": 100,
+   "called": "D",
+   "cands": [
+    {
+     "n": "Mary Peltola",
+     "p": "D",
+     "v": 144583
+    },
+    {
+     "n": "Dan Sullivan",
+     "p": "R",
+     "v": 132022
+    },
+    {
+     "n": "Other candidates",
+     "p": "I",
+     "v": 11754
+    }
+   ],
+   "note": "Certified results: Peltola 50.1%, Sullivan 45.8%. AP called the race on Nov 17; Sullivan conceded on Nov 24. No ranked-choice rounds were needed."
+  },
   "S-AL": {
    "pct": 0,
    "cands": [],
@@ -172,18 +200,6 @@
    "cands": [],
    "called": "R"
   },
-  "S-AK": {
-   "pct": 0,
-   "cands": [],
-   "called": null,
-   "note": "Not called by the AP as of Nov 13. Peltola (D) 49.9%, Sullivan (R) 46.0% with about 97% counted (Alaska Public Media, Nov 13); Peltola declared victory on Nov 14. Ranked-choice tabulation is possible if no one passes 50%."
-  },
-  "S-MS": {
-   "pct": 0,
-   "cands": [],
-   "called": "D",
-   "note": "Colom (D) 49.2%, Hyde-Smith (R) 48.7% per AP figures; Hyde-Smith conceded (reports of Nov 12). Margin was a few dozen votes on election night."
-  },
   "G-FL": {
    "pct": 99.0,
    "cands": [
@@ -203,7 +219,8 @@
      "v": 107721
     }
    ],
-   "called": "R"
+   "called": "R",
+   "note": "Vote counts shown were taken on Nov 4 and are partial."
   },
   "G-GA": {
    "pct": 98.6,
@@ -224,7 +241,8 @@
      "v": 923
     }
    ],
-   "called": "D"
+   "called": "D",
+   "note": "Vote counts shown were taken on Nov 4 and are partial."
   },
   "G-OH": {
    "pct": 98.8,
@@ -245,7 +263,8 @@
      "v": 152991
     }
    ],
-   "called": "D"
+   "called": "D",
+   "note": "Vote counts shown were taken on Nov 4 and are partial."
   },
   "G-KS": {
    "pct": 97.9,
@@ -261,7 +280,8 @@
      "v": 541030
     }
    ],
-   "called": "D"
+   "called": "D",
+   "note": "Vote counts shown were taken on Nov 4 and are partial."
   },
   "G-MI": {
    "pct": 96.6,
@@ -282,7 +302,8 @@
      "v": 85340
     }
    ],
-   "called": "D"
+   "called": "D",
+   "note": "Vote counts shown were taken on Nov 4 and are partial."
   },
   "G-NH": {
    "pct": 90.1,
@@ -303,7 +324,8 @@
      "v": 9751
     }
    ],
-   "called": "R"
+   "called": "R",
+   "note": "Vote counts shown were taken on Nov 4 and are partial."
   },
   "G-TX": {
    "pct": 96.4,
@@ -324,7 +346,8 @@
      "v": 156026
     }
    ],
-   "called": "D"
+   "called": "D",
+   "note": "Vote counts shown were taken on Nov 4 and are partial."
   },
   "G-AZ": {
    "pct": 82.8,
@@ -345,7 +368,8 @@
      "v": 35452
     }
    ],
-   "called": "D"
+   "called": "D",
+   "note": "Vote counts shown were taken on Nov 4 and are partial."
   },
   "G-IA": {
    "pct": 98.4,
@@ -361,7 +385,8 @@
      "v": 607415
     }
    ],
-   "called": "D"
+   "called": "D",
+   "note": "Vote counts shown were taken on Nov 4 and are partial."
   },
   "G-NE": {
    "pct": 90.9,
@@ -382,7 +407,8 @@
      "v": 52184
     }
    ],
-   "called": "R"
+   "called": "R",
+   "note": "Vote counts shown were taken on Nov 4 and are partial."
   },
   "G-WI": {
    "pct": 98.5,
@@ -398,7 +424,8 @@
      "v": 1221668
     }
    ],
-   "called": "D"
+   "called": "D",
+   "note": "Vote counts shown were taken on Nov 4 and are partial."
   },
   "G-NV": {
    "pct": 87.2,
@@ -419,7 +446,8 @@
      "v": 40601
     }
    ],
-   "called": "D"
+   "called": "D",
+   "note": "Vote counts shown were taken on Nov 4 and are partial."
   },
   "G-CA": {
    "pct": 59.3,
@@ -435,7 +463,8 @@
      "v": 2804925
     }
    ],
-   "called": "D"
+   "called": "D",
+   "note": "Vote counts shown were taken on Nov 4 and are partial."
   },
   "G-OR": {
    "pct": 75.1,
@@ -456,7 +485,8 @@
      "v": 43995
     }
    ],
-   "called": "D"
+   "called": "D",
+   "note": "Vote counts shown were taken on Nov 4 and are partial."
   },
   "G-AK": {
    "pct": 73.9,
@@ -483,7 +513,7 @@
      "v": 15713
     }
    ],
-   "note": "Won outright with more than 50% of first-choice votes (called by CNN on Nov 12; no ranked-choice rounds needed). Vote counts shown were taken on Nov 4."
+   "note": "Won outright with more than 50% of first-choice votes (called by CNN on Nov 12). Vote counts shown were taken on Nov 4 and are partial."
   },
   "G-AR": {
    "pct": 0,
